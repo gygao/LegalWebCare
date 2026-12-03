@@ -1,0 +1,15 @@
+{
+  "name": "legal-web-care-local",
+  "compatibility_date": "2026-11-26",
+  "vars": {
+    "SITE_DOMAIN": "example.com",
+    "TURNSTILE_SECRET_KEY": "1x0000000000000000000000000000000AA"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "legal-web-care-local",
+      "database_id": "00000000-0000-4000-8000-000000000001"
+    }
+  ]
+}
