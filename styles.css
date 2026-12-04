@@ -555,6 +555,12 @@ a {
   margin-left: 6px;
 }
 
+.adhoc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
 /* Process */
 .steps-grid {
   display: grid;
