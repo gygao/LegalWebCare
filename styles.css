@@ -535,6 +535,17 @@ a {
   font-weight: 700;
 }
 
+.price-actions {
+  display: grid;
+  gap: 8px;
+}
+
+.price-payment-note {
+  color: var(--muted);
+  font-size: 12.5px;
+  text-align: center;
+}
+
 .adhoc-banner {
   margin-top: 24px;
   background: var(--white);
