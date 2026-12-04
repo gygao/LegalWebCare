@@ -15,7 +15,7 @@ if (!siteKey || !/^[a-z0-9_-]{10,128}$/i.test(siteKey) || (!local && /^\dx0{20}/
 const project = new URL("../", import.meta.url);
 const output = new URL("dist/", project);
 const template = await readFile(new URL("index.html", project), "utf8");
-const html = template.replaceAll("__CONTACT_EMAIL__", "hello@" + domain)
+const html = template.replaceAll("__CONTACT_EMAIL__", "Gary@" + domain)
   .replaceAll("__TURNSTILE_SITE_KEY__", siteKey);
 await mkdir(output, { recursive: true });
 await Promise.all([
